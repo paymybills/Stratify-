@@ -1,0 +1,44 @@
+# Default .gitignore for Stratify Project
+
+# Sensitive Files (User Requested)
+WALKTHROUGH.md
+
+# Logs
+logs/
+*.log
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration
+config.yaml.local
+
+# Build / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Backend
+backend/bin/
+backend/obj/
+
+# Index store
+index_store/

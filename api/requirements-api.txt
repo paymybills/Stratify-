@@ -1,0 +1,2 @@
+# stratify API Bridge - Dependencies
+flask>=3.0.0
